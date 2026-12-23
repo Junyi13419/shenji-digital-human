@@ -7,7 +7,7 @@ REM  (start-component-stack.ps1 must be saved as UTF-8 with BOM)
 REM  2026-10-17: every run appends a full log to logs\launcher.log
 REM              (the window used to close after 8s, so failures left no trace)
 REM ============================================================
-title Vidu S2 component - danmaku full chain
+title SHENJI DH S2 - danmaku full chain
 powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0start-component-stack.ps1" %*
 set RC=%ERRORLEVEL%
 if not "%RC%"=="0" (

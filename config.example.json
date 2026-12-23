@@ -24,7 +24,7 @@
     "model": "deepseek-flash",
     "base_url": "https://api.deepseek.com",
     "key_file": "key.txt",
-    "system_prompt": "你是小雅，二十出头的女孩，说话自然口语化，回应简短。",
+    "system_prompt": "你是神机助手，二十出头的女孩，说话自然口语化，每句不超过二十五个字，回应简短。",
     "history_turns": 15,
     "max_tokens": 600,
     "fallback_models": [
@@ -33,7 +33,7 @@
   },
   "tts": {
     "_provider说明": "留空/omnivoice = WSL2+GPU 的 OmniVoice；say = macOS 自带 say（离线但机械）；edge = 微软在线（免费，自然度上限低）；siliconflow = CosyVoice2（最自然，可克隆音色，按量付费，需在 cloud.siliconflow.cn 申请 sk- 开头的 key 填 sf_api_key）",
-    "provider": "",
+    "provider": "edge",
     "voice": "",
     "say_voice": "Tingting",
     "edge_voice": "zh-CN-XiaoxiaoNeural",

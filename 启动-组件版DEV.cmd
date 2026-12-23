@@ -7,7 +7,7 @@ rem
 rem  ASCII-only on purpose (cmd.exe code-page safety).
 rem  Docs live in README.md (UTF-8).
 rem ============================================================
-title CloudDH-S2-Component (SOURCE / dev)
+title SHENJI-DH-S2-Component (SOURCE / dev)
 cd /d "%~dp0"
 
 set "PY=%~dp0.venv\Scripts\python.exe"

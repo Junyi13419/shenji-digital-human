@@ -206,6 +206,12 @@ class LLMClient:
         _think = (c.get("thinking") or "").strip().lower()
         if _think in ("enabled", "disabled"):
             body["thinking"] = {"type": _think}
+        # 2026-12-24(神机数字人): 不同平台的思考开关字段不同 —— DeepSeek 用
+        # thinking.type, 硅基流动用布尔 enable_thinking。配置里显式给 true/false
+        # 就照发, 不给就不发, 避免给不认识的平台塞未知字段。
+        _et = c.get("enable_thinking")
+        if isinstance(_et, bool):
+            body["enable_thinking"] = _et
         headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
         url = base + "/chat/completions"
         full: list[str] = []

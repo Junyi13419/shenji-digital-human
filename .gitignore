@@ -6,6 +6,7 @@ config.*.bak
 *.key
 *.pem
 key.txt
+key.*
 *api-key*.txt
 
 # ── 运行时状态(每场直播都变) ────────────────────────────
