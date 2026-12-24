@@ -5,6 +5,10 @@
 
 本仓库是第三方修改版本，**不是**上游官方发布。上游项目地址、许可证与改动清单见文末。
 
+![神机数字人 · 组件版 S2 舞台页](assets/docs/stage-ui.png)
+
+> 舞台页实拍：左侧是渲染画面区（数字人未连线时显示占位与连线入口），右栏是字幕/事件流，底部是打字对话、直发动作、打断、点播、快捷指令、参考图、口播工作台。
+
 ## 这台机器能不能跑
 
 不需要显卡。默认配置走在线语音方案，任何能上网的 Windows 机器都能出声；
@@ -110,6 +114,20 @@ Windows + Python 3.12.11 + ffmpeg 9.0.2。两条语音链路都跑通了：
 - 云端连线出画（Vidu 余额为 0、无形象资产，接口返回空 packages/remains）
 
 完整数据与已知问题见 [改造手册.md](改造手册.md)。
+
+## 联系与支持
+
+搭不起来、想改功能、要成套的部署与教程，都可以直接找我：
+
+| 渠道 | 地址 |
+|---|---|
+| 邮件 | chengjunyi1220@gmail.com |
+| X（Twitter） | https://x.com/SHENJI134 |
+| YouTube | https://www.youtube.com/@神机SHENJI |
+| GitHub | https://github.com/junyi413 |
+| 反馈问题 | 在本仓库开 [Issue](https://github.com/Junyi13419/shenji-digital-human/issues) |
+
+提问时请附上：操作系统、Python 版本、`config.json` 里被改过的字段（**密钥请打码**）、以及 `logs/bridge.log` 里对应的报错行。信息给全的，通常一次就能定位。
 
 ## 授权与出处
 
